@@ -1,68 +1,131 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: system-ui, sans-serif;
-    background: #eef3f9;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #ffe4ec, #eee5ff, #e0f7fa);
+    min-height: 100vh;
     margin: 0;
+    padding: 30px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 main {
-    max-width: 34rem;
-    margin: 2rem auto;
-    padding: 1.5rem;
-    background: #fff;
-    border-radius: 12px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(180, 130, 170, 0.18);
 }
 
 h1 {
-    color: #17406b;
+    color: #b45b89;
+    font-size: 35px;
+    text-align: center;
     margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+h1::before {
+    content: "🌷 ";
+}
+
+h1::after {
+    content: " ✨";
 }
 
 label {
     display: block;
-    font-weight: 600;
-    margin-bottom: .4rem;
+    color: #806080;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
 
 input {
-    box-sizing: border-box;
     width: 100%;
-    padding: .7rem;
-    font-size: 1rem;
-    border: 1px solid #9fb2c8;
-    border-radius: 8px;
+    padding: 16px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 2px solid #f2c6df;
+    border-radius: 16px;
+    outline: none;
+    background: #fff8fc;
+    color: #70536c;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #c77daa;
+    box-shadow: 0 0 10px rgba(199, 125, 170, 0.2);
 }
 
 button {
-    margin-top: .8rem;
-    padding: .7rem 1.6rem;
-    font-size: 1rem;
-    color: #fff;
-    background: #17406b;
-    border: 0;
-    border-radius: 8px;
+    display: block;
+    margin: 22px auto 0;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ee9fca, #b99bea);
+    color: white;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 6px 15px rgba(190, 130, 180, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 10px 20px rgba(190, 130, 180, 0.3);
 }
 
 .reply {
-    margin-top: 1.2rem;
-    padding: .4rem 1rem;
-    border-left: 5px solid #2f8a5f;
-    background: #e8f5ee;
-    border-radius: 6px;
-}
-
-.reply.unknown, .reply.error {
-    border-color: #b7791f;
-    background: #fdf3e0;
-}
-
-.source {
+    margin-top: 28px;
+    padding: 20px;
+    border-left: 5px solid #e69bc3;
+    border-radius: 15px;
+    background: #fff0f7;
+    color: #805b78;
+    font-size: 16px;
     font-weight: 600;
 }
 
+.reply p {
+    margin: 0;
+}
+
+.reply.unknown,
+.reply.error {
+    border-color: #e6b65e;
+    background: #fff8e8;
+}
+
+.source {
+    font-weight: 700;
+}
+
 .note {
-    color: #5b6b7b;
-    font-size: .9rem;
+    color: #9a8298;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
 }
