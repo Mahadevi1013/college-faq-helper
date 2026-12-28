@@ -19,5 +19,5 @@
 - As office staff, I want answers only from our FAQ so that rules stay correct.
 - As a student, I want to see the source so that I can trust the answer.
 
-Approved by: ____________
-Date: ____________
+Approved by: Shanmugapriya M
+Date: 28-12-2026

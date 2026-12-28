@@ -29,5 +29,5 @@ A web-based College FAQ Helper that allows students to ask questions and receive
 - Use sample or approved college FAQ information.
 - AI answers must be based on FAQ information.
 
-Approved by: ____________
-Date: ____________
+Approved by: Shanmugapriya M
+Date: 28-12-2026
