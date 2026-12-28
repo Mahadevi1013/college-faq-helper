@@ -6,3 +6,10 @@
 
 Rule: AI proposes, people decide.
 We can explain every file we submit.
+
+## Day 14 – Requirements
+
+- AI tool used: ChatGPT
+- Purpose: To draft project requirements and user stories.
+- Human review: Requirements were checked against the College FAQ Helper project.
+- Final decision: The project team reviewed and selected the relevant suggestions.
